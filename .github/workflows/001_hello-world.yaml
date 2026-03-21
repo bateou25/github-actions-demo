@@ -8,5 +8,5 @@ jobs:
     runs-on: ubuntu-latest # the runner environment (Ubuntu in this case)
 
     steps:
-      -name: Echo Hello World
-      run: echo "Hello, World!"
+      - name: Echo Hello World
+        run: echo "Hello, World!"
