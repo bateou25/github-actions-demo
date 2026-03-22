@@ -1,0 +1,23 @@
+name: 04 Workflow dispatch
+
+on:
+  workflow_dispatch: # This event triggers the workflow manually
+    inputs:
+      username:
+        description: 'Username'
+        default: 'Michael'
+        required: true
+        type: string
+      age:
+        description: 'Age'
+        required: true
+        type: number
+
+jobs:
+  echo-username-age:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo Username and Age
+        run: |
+          echo "Username: ${{ inputs.username }}"
+          echo "Age: ${{ inputs.age }}"
